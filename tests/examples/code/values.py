@@ -5,6 +5,10 @@ from pathlib import Path
 
 the_answer = 42
 
+a_boolean = True
+
+a_huge_number = 10 ** 15
+
 avogadro_constant = 6.02214076e23
 
 negative_number = -0.00012
