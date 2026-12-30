@@ -107,6 +107,26 @@ which gives:
   The resistance is :eng:`physics.RESISTANCE` ohms, rather than :sci:`physics.RESISTANCE` ohms.
 
 
+Role: words – embed an integer as English words
+-----------------------------------------------
+
+The ``:words:`` role displays an integer as English words, which is useful when referring to a
+value in prose:
+
+::
+
+  The resistance is :words:`physics.RESISTANCE` ohms.
+
+which gives:
+
+  The resistance is :words:`physics.RESISTANCE` ohms.
+
+British usage is followed, so 101 is rendered as "one hundred and one", and compound tens and
+units are hyphenated, as in "forty-two". Negative numbers are prefixed with "minus". Only
+integers are supported, up to just below one quadrillion; other types, including booleans and
+floats with integral values, are reported as errors.
+
+
 Role: literal-repr – embed the string representation of an object as a literal
 ------------------------------------------------------------------------------
 

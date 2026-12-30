@@ -2,6 +2,9 @@
 Changelog
 =========
 
+$(next-version) - Adds the words role for rendering integers as English words, for referring to
+values in prose.
+
 0.26.0 - Adds the sci and eng roles for scientific and engineering notation. Implements the
 cell-formats option of the items-table directive, which was previously ignored, and allows its widths
 option to contain * wildcards. Identical table headers are no longer merged if they are beneath
