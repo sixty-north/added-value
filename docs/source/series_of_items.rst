@@ -440,3 +440,26 @@ to one. Here we set it to zero:
    :ordinal-bases: 0
 
 
+Directive: items-tree – display a collection as a tree
+------------------------------------------------------
+
+The ``items-tree`` directive draws a tree like the command-line ``tree`` program. For example,
+the list of months in each quarter used above can be displayed like this:
+
+::
+
+    .. items-tree:: cal.quarter_months
+       :root: Months by quarter
+
+which gives:
+
+.. items-tree:: cal.quarter_months
+   :root: Months by quarter
+
+The root label defaults to ``.``. Mappings and sequences can be nested in any combination and
+are displayed in their original order. A branch is labelled with its mapping key or, for a
+sequence, its zero-based index in brackets. Leaves are displayed as ``key: value`` in a mapping
+and as just the value in a sequence. Strings are leaves, not sequences of characters.
+
+The tree is a literal block, so labels are not interpreted as reStructuredText.
+The standard ``:name:`` and ``:class:`` options are supported.

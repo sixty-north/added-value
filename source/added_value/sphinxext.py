@@ -5,6 +5,7 @@ from added_value.image_ref_directive import ImageRefDirective
 from added_value.items_list_directive import ItemsListDirective
 from added_value.items_table_directive import ItemsTableDirective
 from added_value.items_toc_directive import ItemsTableOfContentsDirective
+from added_value.items_tree_directive import ItemsTreeDirective
 from added_value.literal_block_directive import LiteralBlockDirective
 from added_value.literal_repr_role import literal_repr_role
 from added_value.literal_str_role import literal_str_role
@@ -31,6 +32,7 @@ def setup(app):
     app.add_directive("items-table", ItemsTableDirective)
     app.add_directive("items-list", ItemsListDirective)
     app.add_directive("items-toc", ItemsTableOfContentsDirective)
+    app.add_directive("items-tree", ItemsTreeDirective)
     app.add_directive("literal-block", LiteralBlockDirective)
     app.add_directive("image-ref", ImageRefDirective)
     app.add_role("literal-repr", literal_repr_role)

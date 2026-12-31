@@ -5,6 +5,15 @@ from pathlib import Path
 
 the_answer = 42
 
+project = {
+    "source": {"package": ["__init__.py", "example.py"]},
+    "tests": ["test_example.py"],
+    "metadata": {"version": 1},
+}
+
+recursive_list = []
+recursive_list.append(recursive_list)
+
 avogadro_constant = 6.02214076e23
 
 negative_number = -0.00012
